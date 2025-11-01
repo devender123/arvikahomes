@@ -1,0 +1,93 @@
+﻿@model IEnumerable<arvikahomes.ModelClass.ArticleList>
+@{
+    ViewData["Title"] = "Articles List";
+    Layout = "~/Views/Shared/_Layoutadmin.cshtml";
+}
+<section class="content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <div class="clearfix">&nbsp;</div>
+                <div class="text-light">
+                    <a href="/ArticlesManagement/Create" class='btn btn-primary btn-sm'>
+                        <i class="fa fa-plus" aria-hidden="true"></i>
+                        Add Article
+                    </a>
+                </div>
+
+                <div class="clearfix">&nbsp;</div>
+                <div class="card card-primary ">
+                    <div class="card-header">
+                        <h3 class="card-title">
+                            Article
+                            List
+                        </h3>
+                    </div>
+                    <div class="card-body table-responsive" style="overflow-x:auto;">
+ 
+                        @{
+                            int i = 0;
+                        }
+                        <table id="example1" class="table table-bordered table-striped">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Actions</th>
+                                    <th>Meta Title</th>
+                                    <th>Article Title</th>
+                                    <th>URL</th>
+
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @foreach (var item in Model)
+                                {
+                                    i = i + 1;
+                                    <tr>
+                                        <td>
+                                            @i
+                                        </td>
+
+                                        <td>
+                                            <form class="form-horizontal" method="post">
+                                                <a class="btn btn-info btn-sm" href="/ArticlesManagement/Edit?ObjectId=@item.ObjectID">
+                                                    <i class="fas fa-pencil-alt">
+                                                    </i>
+                                                </a>
+                                                <input type="hidden" value="@item.ObjectID" id="ObjectId" name="ObjectId">
+                                                <button type="submit" class="btn btn-danger btn-sm">
+                                                    <i class="fas fa-trash">
+                                                    </i>
+                                                </button>
+                                            </form>
+
+                                        </td>
+                                        <td>@item.MetaTitle</td>
+                                        <td>@item.ArticlesTitle</td>
+                                        <td>@item.Url</td> 
+                                    </tr>
+                                }
+                       
+                            
+                            
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<script>
+    $(function () {
+        $("#example1").DataTable({
+            "responsive": true, "lengthChange": false, "autoWidth": false,
+        }).buttons().container().appendTo('#example1_wrapper .col-md-6:eq(0)');
+
+    });
+</script>
+
+

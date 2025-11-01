@@ -1,0 +1,290 @@
+@font-face {
+    font-family: "flaticon";
+    src: url("../fonts/flaticon05b8.ttf?5f3088c12067da95f9544eff6bcdda2e") format("truetype"),
+url("../fonts/flaticon05b8.woff?5f3088c12067da95f9544eff6bcdda2e") format("woff"),
+url("../fonts/flaticon05b8.woff2?5f3088c12067da95f9544eff6bcdda2e") format("woff2"),
+url("../fonts/flaticon05b8.eot?5f3088c12067da95f9544eff6bcdda2e#iefix") format("embedded-opentype"),
+url("../fonts/flaticon05b8.svg?5f3088c12067da95f9544eff6bcdda2e#flaticon") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-truck:before {
+    content: "\f101";
+}
+.flaticon-truck-1:before {
+    content: "\f102";
+}
+.flaticon-delivery:before {
+    content: "\f103";
+}
+.flaticon-delivery-box:before {
+    content: "\f104";
+}
+.flaticon-logistics:before {
+    content: "\f105";
+}
+.flaticon-boxes:before {
+    content: "\f106";
+}
+.flaticon-order:before {
+    content: "\f107";
+}
+.flaticon-shipment:before {
+    content: "\f108";
+}
+.flaticon-logistics-1:before {
+    content: "\f109";
+}
+.flaticon-delivery-1:before {
+    content: "\f10a";
+}
+.flaticon-logistics-2:before {
+    content: "\f10b";
+}
+.flaticon-logistics-3:before {
+    content: "\f10c";
+}
+.flaticon-logistics-delivery:before {
+    content: "\f10d";
+}
+.flaticon-logistics-4:before {
+    content: "\f10e";
+}
+.flaticon-delivery-truck:before {
+    content: "\f10f";
+}
+.flaticon-box:before {
+    content: "\f110";
+}
+.flaticon-global-distribution:before {
+    content: "\f111";
+}
+.flaticon-delivery-box-1:before {
+    content: "\f112";
+}
+.flaticon-warehouse:before {
+    content: "\f113";
+}
+.flaticon-shield:before {
+    content: "\f114";
+}
+.flaticon-cloud:before {
+    content: "\f115";
+}
+.flaticon-data-transfer:before {
+    content: "\f116";
+}
+.flaticon-mail:before {
+    content: "\f117";
+}
+.flaticon-envelope:before {
+    content: "\f118";
+}
+.flaticon-location:before {
+    content: "\f119";
+}
+.flaticon-phone-call:before {
+    content: "\f11a";
+}
+.flaticon-like:before {
+    content: "\f11b";
+}
+.flaticon-shopping-cart:before {
+    content: "\f11c";
+}
+.flaticon-like-1:before {
+    content: "\f11d";
+}
+.flaticon-team:before {
+    content: "\f11e";
+}
+.flaticon-stats:before {
+    content: "\f11f";
+}
+.flaticon-business:before {
+    content: "\f120";
+}
+.flaticon-analytics:before {
+    content: "\f121";
+}
+.flaticon-stats-1:before {
+    content: "\f122";
+}
+.flaticon-presentation:before {
+    content: "\f123";
+}
+.flaticon-darts:before {
+    content: "\f124";
+}
+.flaticon-bar-chart:before {
+    content: "\f125";
+}
+.flaticon-idea:before {
+    content: "\f126";
+}
+.flaticon-analysis:before {
+    content: "\f127";
+}
+.flaticon-rocket:before {
+    content: "\f128";
+}
+.flaticon-support:before {
+    content: "\f129";
+}
+.flaticon-finance:before {
+    content: "\f12a";
+}
+.flaticon-pie-chart:before {
+    content: "\f12b";
+}
+.flaticon-price-label:before {
+    content: "\f12c";
+}
+.flaticon-linkedin:before {
+    content: "\f12d";
+}
+.flaticon-focus:before {
+    content: "\f12e";
+}
+.flaticon-textile:before {
+    content: "\f12f";
+}
+.flaticon-thread:before {
+    content: "\f130";
+}
+.flaticon-knitting:before {
+    content: "\f131";
+}
+.flaticon-fabric:before {
+    content: "\f132";
+}
+.flaticon-fabric-1:before {
+    content: "\f133";
+}
+.flaticon-towel:before {
+    content: "\f134";
+}
+.flaticon-textile-1:before {
+    content: "\f135";
+}
+.flaticon-knitting-1:before {
+    content: "\f136";
+}
+.flaticon-cloth:before {
+    content: "\f137";
+}
+.flaticon-yarn:before {
+    content: "\f138";
+}
+.flaticon-layers:before {
+    content: "\f139";
+}
+.flaticon-thread-1:before {
+    content: "\f13a";
+}
+.flaticon-textile-2:before {
+    content: "\f13b";
+}
+.flaticon-thin:before {
+    content: "\f13c";
+}
+.flaticon-fabric-2:before {
+    content: "\f13d";
+}
+.flaticon-breathable:before {
+    content: "\f13e";
+}
+.flaticon-rug:before {
+    content: "\f13f";
+}
+.flaticon-wool:before {
+    content: "\f140";
+}
+.flaticon-knitting-2:before {
+    content: "\f141";
+}
+.flaticon-wool-ball:before {
+    content: "\f142";
+}
+.flaticon-textile-3:before {
+    content: "\f143";
+}
+.flaticon-material:before {
+    content: "\f144";
+}
+.flaticon-textile-4:before {
+    content: "\f145";
+}
+.flaticon-moisture-wicking-fabric:before {
+    content: "\f146";
+}
+.flaticon-feather:before {
+    content: "\f147";
+}
+.flaticon-cotton:before {
+    content: "\f148";
+}
+.flaticon-knitting-3:before {
+    content: "\f149";
+}
+.flaticon-test:before {
+    content: "\f14a";
+}
+.flaticon-wool-ball-1:before {
+    content: "\f14b";
+}
+.flaticon-silk:before {
+    content: "\f14c";
+}
+.flaticon-shirt:before {
+    content: "\f14d";
+}
+.flaticon-leather:before {
+    content: "\f14e";
+}
+.flaticon-water-resistant:before {
+    content: "\f14f";
+}
+.flaticon-silk-1:before {
+    content: "\f150";
+}
+.flaticon-textile-5:before {
+    content: "\f151";
+}
+.flaticon-yarn-1:before {
+    content: "\f152";
+}
+.flaticon-sewing:before {
+    content: "\f153";
+}
+.flaticon-cloth-1:before {
+    content: "\f154";
+}
+.flaticon-knitting-4:before {
+    content: "\f155";
+}
+.flaticon-water-resistant-1:before {
+    content: "\f156";
+}
+.flaticon-breathable-1:before {
+    content: "\f157";
+}
+.flaticon-water-resistant-2:before {
+    content: "\f158";
+}
+.flaticon-silk-2:before {
+    content: "\f159";
+}
+.flaticon-weaving:before {
+    content: "\f15a";
+}

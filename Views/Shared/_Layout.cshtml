@@ -1,0 +1,234 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - arvikahomes</title>
+    
+    <link rel="stylesheet" type="text/css" href="~/css/bootstrap.min.css" asp-append-version="true" />
+    <link rel="stylesheet" type="text/css" href="~/css/animate.css" asp-append-version="true" />
+    <link rel="stylesheet" type="text/css" href="~/css/all-fontawesome.min.css" asp-append-version="true" />
+    <link rel="stylesheet" type="text/css" href="~/css/flaticon.css" asp-append-version="true" />
+    <link rel="stylesheet" type="text/css" href="~/css/slick.css" asp-append-version="true" />
+    <link rel="stylesheet" type="text/css" href="~/css/magnific-popup.min.css" asp-append-version="true" />
+    <link rel="stylesheet" type="text/css" href="~/css/default.css" asp-append-version="true" />
+    <link rel="stylesheet" type="text/css" href="~/css/style.css" asp-append-version="true" />
+    <link rel="stylesheet" type="text/css" href="~/css/megamenu.css" asp-append-version="true" />
+    <link rel="stylesheet" type="text/css" href="~/css/responsive.css" asp-append-version="true" />
+</head>
+<body>
+    <div class="page">
+
+
+        <header id="masthead" class="header yv-header-style-03">
+            <!-- topbar -->
+            <div class="top_bar yv-bgcolor-darkgrey clearfix">
+                <div class="container">
+                    <div class="row no-gutters">
+                        <div class="col-xl-12 d-flex flex-row align-items-center">
+                            <div class="top_bar_contact_item">
+                                <div class="top_bar_icon"><i class="fal fa-envelope"></i></div><a href="https://themes.themewild.com/cdn-cgi/l/email-protection#731a1d151c33171c1e121a1d5d101c1e"><span class="__cf_email__" data-cfemail="442d2a222b04202b29252d2a6a272b29">[email&#160;protected]</span></a>
+                            </div>
+                            <div class="top_bar_contact_item">
+                                <div class="top_bar_icon"><i class="fal fa-map-marker-alt"></i></div>2872 Hillhaven Drive,New York,USA
+                            </div>
+                            <div class="top_bar_contact_item top_bar_social p-0">
+                                <ul class="social-icons list-inline">
+                                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-x-twitter"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                    <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                </ul>
+                            </div>
+                            <div class="top_bar_contact_item">
+                                <div class="header_search">
+                                    <a href="#" class="btn-default search_btn"><i class="far fa-search"></i></a>
+                                    <div class="header_search_content">
+                                        <div class="header_search_content_inner">
+                                            <a href="#" class="close_btn"><i class="fal fa-times"></i></a>
+                                            <form id="searchbox" method="get" action="#">
+                                                <input class="search_query" type="text" id="search_query_top" name="s" placeholder="Enter Keyword" value="">
+                                                <button type="submit" class="btn close-search"><i class="fal fa-search"></i></button>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div> 
+            @await Html.PartialAsync("_ContentPageMenu")
+        </header><!--header end-->
+        <!-- Banner -->
+        <div class="banner_slider_wrapper">
+            <div class="banner_slider banner_slider_2">
+                <div class="slide">
+                    <div class="slide_img" style="background-image: url(../img/slides/slider-1.jpg);"></div>
+                    <div class="slide__content">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <div class="slide__content--headings yv-textcolor-white margin_bottom100 res-991-margin_bottom0">
+                                        <span data-animation="fadeInDown" class="border_text">We Are From - 1990</span>
+                                        <h2 data-animation="fadeInDown">Get Quality Fabric  For <br>  Your Business</h2>
+                                        <p data-animation="fadeInDown">There are many variations of passages of Lorem Ipsum available.</p>
+                                        <div class="d-inline-block margin_top40 res-767-margin_top30" data-animation="fadeInUp" data-delay="1.4">
+                                            <a class="yv-btn yv-btn-style-fill yv-btn-size-md yv-btn-color-skincolor" href="about-us.html">Learn More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide_img" style="background-image: url(../img/slides/slider-2.jpg);"></div>
+                    <div class="slide__content">
+                        <div class="container">
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <div class="slide__content--headings yv-textcolor-white margin_bottom100 res-991-margin_bottom0">
+                                        <span data-animation="fadeInDown" class="border_text">We Are From - 1990</span>
+                                        <h2 data-animation="fadeInDown">Get Quality Fabric  For <br>  Your Business</h2>
+                                        <p data-animation="fadeInDown">There are many variations of passages of Lorem Ipsum available.</p>
+                                        <div class="d-inline-block margin_top40 res-767-margin_top30" data-animation="fadeInUp" data-delay="1.4">
+                                            <a class="yv-btn yv-btn-style-fill yv-btn-size-md yv-btn-color-skincolor" href="about-us.html">Learn More</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        @RenderBody()
+        <!--footer start-->
+        <footer class="footer widget-footer  yv-textcolor-white clearfix">
+            <div class="first-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-9 widget-area">
+                            <div class="widget widget_text clearfix">
+                                <div class="d-sm-flex align-items-center">
+                                    <div class="footer-logo">
+                                        <img id="footer-logo-img" class="img-fluid auto_size" src="~/img/logo-white.png" alt="image">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-12 col-md-12 col-lg-3 widget-area">
+                            <div class="widget widget_social clearfix">
+                                <div class="social-icons text-lg-right">
+                                    <ul class="social-icons list-inline">
+                                        <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-x-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                                        <li><a href="#"><i class="fab fa-whatsapp"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="second-footer">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 widget-area">
+                            <div class="widget widget_text margin_right10 clearfix">
+                                <h3 class="widget-title">Newsletter</h3>
+                                <p>Subscribe our newsletter to get latest update and news.</p>
+                                <div class="widget-area">
+                                    <div class="widget newsletter_widget clearfix">
+                                        <form class="newsletter-form" action="#">
+                                            <div>
+                                                <input type="email" name="EMAIL" id="txtemail" placeholder="Your Email" required="">
+                                                <button class="yv-btn yv-icon-btn-right yv-btn-style-fill yv-btn-color-skincolor" type="submit">Subscribe us<i class="fal fa-paper-plane text-white"></i></button>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 widget-area">
+                            <div class="widget widget_nav_menu clearfix">
+                                <h3 class="widget-title">Our Services</h3>
+                                <ul id="menu-footer-quick-links" class="menu">
+                                    <li><a href="#">Fabric Development</a></li>
+                                    <li><a href="#">Digital Fabric Printing</a></li>
+                                    <li><a href="#">Fabric Dyeing</a></li>
+                                    <li><a href="#">Quality Engineering</a></li>
+                                    <li><a href="#">Fabric Finishing</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 widget-area">
+                            <div class="widget widget-recent-post clearfix">
+                                <h3 class="widget-title">Recent Posts</h3>
+                                <ul class="widget-post yv-recent-post-list">
+                                    <li>
+                                        <a href="blog-single.html"><img class="img-fluid" src="~/img/blog/thumb-1.jpg" alt="post-img"></a>
+                                        <div class="post-detail">
+                                            <a href="blog-single.html">There are many variations available</a>
+                                            <span class="post-date">Feb 25, 2025</span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="blog-single.html"><img class="img-fluid" src="~/img/blog/thumb-2.jpg" alt="post-img"></a>
+                                        <div class="post-detail">
+                                            <a href="blog-single.html">There are many variations available</a>
+                                            <span class="post-date">Feb 25, 2025</span>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="col-xs-12 col-sm-6 col-md-6 col-lg-3 widget-area">
+                            <div class="widget widget-latest-tweets clearfix">
+                                <h3 class="widget-title">Contact Us</h3>
+                                <ul class="widget_contact_wrapper">
+                                    <li><i class="yv-textcolor-skincolor fal fa-map-marker-alt"></i>2872  Hillhaven Drive,New York,USA</li>
+                                    <li><i class="yv-textcolor-skincolor fal fa-phone"></i>(+1) 123 654 7894</li>
+                                    <li><i class="yv-textcolor-skincolor fal fa-envelope"></i><a href="https://themes.themewild.com/cdn-cgi/l/email-protection#d4bdbab2bb94b0bbb9b5bdbafab7bbb9"><span class="__cf_email__" data-cfemail="9af3f4fcf5dafef5f7fbf3f4b4f9f5f7">[email&#160;protected]</span></a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-footer-text copyright">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="text-center">
+                                <span class="cpy-text">Copyright © <span id="date"></span> <a href="#" class="yv-textcolor-skincolor font-weight-500">TEXTILE </a> All rights reserved.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!--footer end-->
+        <!--back-to-top start-->
+        <a id="totop" href="#top">
+            <i class="far fa-level-up"></i>
+        </a>
+
+    </div>
+    <script src="~/js/jquery-3.7.1.min.js"></script>
+    <script src="~/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/jquery.easing.js"></script>
+    <script src="~/js/jquery-waypoints.js"></script>
+    <script src="~/js/jquery-validate.js"></script>
+    <script src="~/js/magnific-popup.min.js"></script>
+    <script src="~/js/slick.min.js"></script>
+    <script src="~/js/numinate.min.js"></script>
+    <script src="~/js/imagesloaded.min.js"></script>
+    <script src="~/js/jquery-isotope.js"></script>
+    <script src="~/js/main.js"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>

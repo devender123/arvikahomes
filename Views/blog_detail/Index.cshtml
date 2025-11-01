@@ -1,0 +1,186 @@
+﻿@{
+    ViewData["Title"] = "about_us";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+@await Html.PartialAsync("_ContentPageMenu")
+
+
+
+
+
+<section class="page-title" style="background-image: url(images/background/page-title-bg.jpg);">
+    <div class="auto-container">
+        <div class="title-outer text-center">
+            <h1 class="title">News & Articles</h1>
+
+        </div>
+    </div>
+</section>
+<!-- end main-content -->
+<!-- Blog Section -->
+<section class="blog-section">
+    <div class="icon-plane-4 bounce-y"></div>
+    <div class="auto-container">
+        <div class="row">
+            <!-- News Block -->
+            @foreach (var iten in Model)
+            {
+                <div class="blog-block col-lg-4 col-md-6 wow fadeInUp">
+                    <div class="inner-box">
+
+                        <div class="content-box">
+                            <p class="title">
+                                <a href="/blogs/@iten.Url">
+                                    @(iten.ShortDescription?.Length > 80
+                                                                    ? iten.ShortDescription.Substring(0, 80) + "..."
+                                                                    : iten.ShortDescription)
+                            </a>
+
+
+
+
+                            </p>
+                            <a class="read-more" href="@Url.Action("Detail", "blog_detail", new { ObjectID = iten.ObjectID })">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                        }
+
+
+
+
+            <!-- News Block -->
+            @*      <div class="blog-block col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="200ms">
+                        <div class="inner-box">
+                            <div class="image-box">
+                                <figure class="image">
+                                    <a href="news-details.html">
+                                        <img src="images/resource/blog2-2.jpg" alt="Image">
+                                        <img src="images/resource/blog2-2.jpg" alt="Image">
+                                    </a>
+                                </figure>
+                                <span class="date"> <strong>25 <span>Jun</span> </strong> </span>
+                            </div>
+                            <div class="content-box">
+                                <ul class="post-meta">
+                                    <li><i class="fal fa-user"></i>by Humaun</li>
+                                    <li><i class="fa fas fa-comments"></i>1 Comments</li>
+                                </ul>
+                                <h4 class="title"><a href="news-details.html">Everything You Need to Know About Litigation</a></h4>
+                                <a class="read-more" href="news-details.html">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- News Block -->
+                    <div class="blog-block col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="300ms">
+                        <div class="inner-box">
+                            <div class="image-box">
+                                <figure class="image">
+                                    <a href="news-details.html">
+                                        <img src="images/resource/blog2-3.jpg" alt="Image">
+                                        <img src="images/resource/blog2-3.jpg" alt="Image">
+                                    </a>
+                                </figure>
+                                <span class="date"> <strong>25 <span>Jun</span> </strong> </span>
+                            </div>
+                            <div class="content-box">
+                                <ul class="post-meta">
+                                    <li><i class="fal fa-user"></i>by Humaun</li>
+                                    <li><i class="fa fas fa-comments"></i>1 Comments</li>
+                                </ul>
+                                <h4 class="title"><a href="news-details.html">10 secrets of success of ISA Legal Service</a></h4>
+                                <a class="read-more" href="news-details.html">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- News Block -->
+                    <div class="blog-block col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="400ms">
+                        <div class="inner-box">
+                            <div class="image-box">
+                                <figure class="image">
+                                    <a href="news-details.html">
+                                        <img src="images/resource/blog2-2.jpg" alt="Image">
+                                        <img src="images/resource/blog2-2.jpg" alt="Image">
+                                    </a>
+                                </figure>
+                                <span class="date"> <strong>25 <span>Jun</span> </strong> </span>
+                            </div>
+                            <div class="content-box">
+                                <ul class="post-meta">
+                                    <li><i class="fal fa-user"></i>by Humaun</li>
+                                    <li><i class="fa fas fa-comments"></i>1 Comments</li>
+                                </ul>
+                                <h4 class="title"><a href="news-details.html">Everything You Need to Know About Litigation</a></h4>
+                                <a class="read-more" href="news-details.html">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- News Block -->
+                    <div class="blog-block col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="500ms">
+                        <div class="inner-box">
+                            <div class="image-box">
+                                <figure class="image">
+                                    <a href="news-details.html">
+                                        <img src="images/resource/blog2-3.jpg" alt="Image">
+                                        <img src="images/resource/blog2-3.jpg" alt="Image">
+                                    </a>
+                                </figure>
+                                <span class="date"> <strong>25 <span>Jun</span> </strong> </span>
+                            </div>
+                            <div class="content-box">
+                                <ul class="post-meta">
+                                    <li><i class="fal fa-user"></i>by Humaun</li>
+                                    <li><i class="fa fas fa-comments"></i>1 Comments</li>
+                                </ul>
+                                <h4 class="title"><a href="news-details.html">10 secrets of success of ISA Legal Service</a></h4>
+                                <a class="read-more" href="news-details.html">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- News Block -->
+                    <div class="blog-block col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="600ms">
+                        <div class="inner-box">
+                            <div class="image-box">
+                                <figure class="image">
+                                    <a href="news-details.html">
+                                        <img src="images/resource/blog2-1.jpg" alt="Image">
+                                        <img src="images/resource/blog2-1.jpg" alt="Image">
+                                    </a>
+                                </figure>
+                                <span class="date"> <strong>25 <span>Jun</span> </strong> </span>
+                            </div>
+                            <div class="content-box">
+                                <ul class="post-meta">
+                                    <li><i class="fal fa-user"></i>by Humaun</li>
+                                    <li><i class="fas fa-comments"></i>1 Comments</li>
+                                </ul>
+                                <h4 class="title"><a href="news-details.html">The best legacyto visit in the Caribbean</a></h4>
+                                <a class="read-more" href="news-details.html">Learn More</a>
+                            </div>
+                        </div>
+                    </div> *@
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,131 @@
+﻿@model arvikahomes.ModelClass.Article
+@{
+    ViewData["Title"] = "Update Article";
+    Layout = "~/Views/Shared/_Layoutadmin.cshtml";
+}
+<link rel="stylesheet" href="../../plugins/fontawesome-free/css/all.min.css" />
+<link rel="stylesheet" href="../../plugins/summernote/summernote-bs4.min.css" />
+<section class="content">
+    <div class="row">
+        <div class="col-md-12">
+            <form class="form-horizontal" method="post" enctype="multipart/form-data" novalidate="novalidate">
+                <div class="clearfix">&nbsp;</div>
+                <div class="card card-primary">
+                    <div class="card-header">
+                        <h3 class="card-title">
+                            Update Articles
+                        </h3>
+                        <div class="card-tools">
+                            <button type="button" class="btn btn-tool" data-card-widget="collapse" title="Collapse">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+
+
+                    <div class="card-body" style="display: block;">
+                        <div class="row">
+                            @if (@ViewBag.msg != null)
+                            {
+                                <div class="col-md-12">
+                                    <div class="alert alert-success">
+                                        @ViewBag.msg.
+                                    </div>
+                                </div>
+                            }
+                            <div class="col-md-8">
+                                <div class="form-group">
+
+                                    <label class="control-label">Articles Meta Title</label>
+                                    <input class="form-control" placeholder="Articles Meta Title" asp-for="MetaTitle">
+                                    <span class="text-danger field-validation-valid" data-valmsg-for="MetaTitle" data-valmsg-replace="true"></span>
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-12">
+                                <div class="form-group">
+                                    <label class="control-label">Meta Description</label>
+                                    <textarea class="form-control" placeholder="Meta Description" asp-for="MetaDescription"></textarea>
+                                    <span class="text-danger field-validation-valid" asp-validation-for="MetaDescription"></span>
+                                </div>
+                            </div>
+
+
+                            <div class="col-md-12">
+                                <div class="form-group">
+                                    <label class="control-label">Articles Title</label>
+                                    <input class="form-control" placeholder="Articles Title" asp-for="ArticlesTitle" />
+                                    <span class="text-danger field-validation-valid" asp-validation-for="ArticlesTitle"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-md-12">
+                                <div class="form-group">
+                                    <label class="control-label">Short Description</label>
+                                    <input class="form-control" maxlength="150" placeholder="Short Description" asp-for="ShortDescription">
+                                    <span class="text-danger field-validation-valid" asp-validation-for="ShortDescription"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-md-12">
+                                <div class="form-group">
+                                    <label class="control-label">Articles Url</label>
+                                    <input class="form-control" placeholder="Articles Url" asp-for="Url">
+                                    <span class="text-danger field-validation-valid" data-valmsg-for="Url" data-valmsg-replace="true"></span>
+                                </div>
+                            </div>
+
+                            <div class="col-md-12">
+                                <label for="ProfilePicturePath">Articles Picture</label>
+                                <input type="file" name="Articlesimg" id="Articlesimg" class="form-control-file" />
+                                <div class="clearfix">&nbsp;</div>
+                                <input type="hidden" asp-for="ObjectID" />
+                                @if (Model != null && Model.ObjectID != Guid.Empty)
+                                {
+                                    string Img = Model.ObjectID + ".jpg";
+
+                                    if (!string.IsNullOrEmpty(Img))
+                                    {
+                                        <img src="~/articlesimg/@Img" alt="Article Image" class="img-responsive img-fluid img-thumbnail" />
+                                    }
+                                }
+
+
+                            </div> 
+                            <div class="col-md-12">
+                                <div class="form-group">
+                                    <label class="control-label">Description</label>
+                                    <textarea class="form-control" placeholder="Description" asp-for="ArticlesDescription"></textarea>
+                                    <span class="text-danger field-validation-valid" data-valmsg-for="ArticlesDescription" data-valmsg-replace="true"></span>
+                                </div>
+                            </div> 
+                        </div>
+                    </div> 
+                    <div class="card-footer">
+                        <input type="submit" class="btn btn-primary btn-sm" value="Update">
+                        <a href="/ArticlesManagement/" class="btn btn-danger btn-sm">Back to list</a>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+
+<script src="../../plugins/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="../../plugins/summernote/summernote-bs4.min.js"></script>
+
+<script>
+    $(function () {
+        $('#ArticlesDescription').summernote({
+            height: 500
+        });
+        $('#ArticlesImage').summernote({
+            height: 150
+        });
+    });
+</script>
+
+

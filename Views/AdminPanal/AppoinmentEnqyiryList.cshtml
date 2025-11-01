@@ -1,0 +1,91 @@
+﻿@model IEnumerable<arvikahomes.ModelClass.Enquiry>
+@{
+    ViewData["Title"] = "Contact Us Enquiry List";
+    Layout = "~/Views/Shared/_Layoutadmin.cshtml";
+}
+<section class="content">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-12">
+                <div class="clearfix">&nbsp;</div>
+
+                <div class="card card-primary ">
+                    <div class="card-header">
+                        <h3 class="card-title">
+                            Appoinment Enquiry
+                            List
+                        </h3>
+                    </div>
+                    <div class="card-body table-responsive" style="overflow-x:auto;">
+                        @if (@ViewBag.msg != null)
+                        {
+                            <div class="col-md-12">
+                                <div class="alert alert-success">
+                                    @ViewBag.msg.
+                                </div>
+                            </div>
+                        }
+                       
+                        <table id="example1" class="table table-bordered table-striped">
+                            <thead>
+                                <tr>
+                                    <th>#</th>
+                                    <th>Actions</th>
+                                    <th>First Name</th>
+                                    <th>Last Name</th>
+                                    <th>Email</th>
+                                    <th>Phone</th>
+                                    
+                                    <th>Subject</th>
+                                    <th>Message</th>
+                                    <th>Date</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                @{
+                                    int i = 0;
+                                }
+                                @foreach (var item in Model)
+                                {
+                                    i = i + 1;
+                                    <tr>
+                                        <td>@i</td>
+                                        <td>
+                                            <form class="form-horizontal" method="post">
+                                                <input type="hidden" value="@item.Id" id="Id" name="Id" />
+                                                <button type="submit" class="btn btn-danger btn-sm">
+                                                    <i class="fas fa-trash"></i>
+                                                </button>
+                                            </form>
+                                        </td>
+                                        <td>@item.FirstName</td>
+                                        <td>@item.LastName</td>
+                                        <td>@item.Email</td>
+                                        <td>@item.Phone</td>
+                                       
+                                        <td>@item.Subject</td>
+                                        <td>@item.message</td>
+                                        <td>@item.SaveDate.ToString("dddd, dd MMMM yyyy hh:mm tt")</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<script>
+    $(function () {
+        $("#example1").DataTable({
+            "responsive": true, "lengthChange": false, "autoWidth": false,
+        }).buttons().container().appendTo('#example1_wrapper .col-md-6:eq(0)');
+
+    });
+</script>
+
